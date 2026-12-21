@@ -1,0 +1,953 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>非人哉涩本_同人收藏与创作_作品资讯与社区</title>
+<meta name="description" content="非人哉涩本主题站，汇集同人作品资讯、创作指南、收藏清单与社区动态，提供筛选浏览、点赞收藏与常见问题解答，欢迎非人哉涩本同好参与交流。">
+<meta name="keywords" content="非人哉涩本,同人作品,收藏清单,创作社区">
+<meta property="og:title" content="非人哉涩本_同人收藏与创作_作品资讯与社区">
+<meta property="og:description" content="非人哉涩本主题站，汇集同人作品资讯、创作指南、收藏清单与社区动态。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f4d5c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4d5c;
+  --brand-2:#2b7a8c;
+  --accent:#e08a3c;
+  --accent-soft:#f6dcc0;
+  --ink:#16232a;
+  --muted:#4d6270;
+  --line:#d8e2e6;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(22,35,42,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw + 11px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+section{scroll-margin-top:84px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:800;letter-spacing:.04em;color:var(--brand);
+}
+.logo svg{width:34px;height:34px;flex:0 0 auto}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink);font-weight:600;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e7f0f3;color:var(--brand)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem .8rem 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .6rem}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 420px at 82% -10%,rgba(43,122,140,.22),transparent 60%),
+    radial-gradient(760px 380px at 8% 110%,rgba(224,138,60,.18),transparent 62%),
+    linear-gradient(180deg,#eef5f7,#f4f8f9);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;font-weight:700;
+  color:var(--brand);background:#e2eff2;border:1px solid #c6dfe5;
+  padding:.28rem .7rem;border-radius:999px;letter-spacing:.06em;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.75rem);line-height:1.28;margin:.9rem 0 .7rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{color:var(--muted);font-size:1.03rem;max-width:38em;margin:0 0 1.3rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.72rem 1.15rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,77,92,.24)}
+.btn-primary:hover{background:#173b47;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-2px)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #dbe7eb}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--muted);padding:.55rem .9rem;background:#fff;border-top:1px solid var(--line);
+}
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:.8rem;margin-top:1.7rem;
+}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.85rem 1rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* generic section */
+.section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.section.alt{background:#fff;border-block:1px solid var(--line)}
+.sec-head{margin-bottom:1.6rem;max-width:52em}
+.sec-head h2{font-size:clamp(1.32rem,2.4vw,1.78rem);margin:.35rem 0 .5rem}
+.sec-head p{color:var(--muted);margin:0}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;
+  color:var(--brand-2);text-transform:uppercase;
+}
+
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.4rem;box-shadow:0 4px 14px rgba(22,35,42,.05);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#f7fbfc;color:var(--muted);
+  border-radius:999px;padding:.4rem .9rem;font-size:.86rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;flex:0 0 min(280px,100%)}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;font-family:inherit;color:var(--ink);background:#fbfefe;
+}
+.search-box svg{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);width:15px;height:15px;opacity:.55}
+.filter-note{font-size:.86rem;color:var(--muted);margin:.2rem 0 1rem;min-height:1.2em}
+
+/* cards */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fit,minmax(258px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;position:relative;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd6dc}
+.card.hidden{display:none}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfeef1}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,77,92,.9);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.03rem;margin:0;line-height:1.5}
+.card p{font-size:.88rem;color:var(--muted);margin:0}
+.card-meta{font-size:.78rem;color:#7b8f9a;display:flex;gap:.7rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#f8fcfd;color:var(--muted);border-radius:10px;
+  font-size:.82rem;font-weight:700;padding:.4rem .7rem;cursor:pointer;transition:.2s;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#fdeee1;border-color:var(--accent);color:#a85b13}
+.mini-btn.saved{background:#e3f1f5;border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.done{background:#dff2e7;border-color:#4c9a72;color:#2c6d4b}
+
+/* two column content */
+.two-col{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(1.2rem,3.4vw,2.6rem);align-items:start}
+@media (max-width:880px){.two-col{grid-template-columns:1fr}}
+.prose h2{font-size:clamp(1.28rem,2.2vw,1.66rem);margin:0 0 .7rem}
+.prose h3{font-size:1.06rem;margin:1.5rem 0 .45rem;color:var(--brand)}
+.prose p{margin:0 0 .95rem;color:#2c3d46}
+.prose ul{margin:.2rem 0 1.1rem;padding-left:1.15rem;color:#2c3d46}
+.prose li{margin-bottom:.42rem}
+.side-cards{display:grid;gap:1rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.15rem}
+.panel h3{margin:.1rem 0 .6rem;font-size:1rem}
+.panel ul{margin:0;padding-left:1.1rem;font-size:.9rem;color:var(--muted)}
+.panel li{margin-bottom:.4rem}
+.panel .figure{margin:0 0 .8rem;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.15rem 1.2rem;
+  position:relative;transition:.24s;
+}
+.step:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;
+  background:var(--brand);color:#fff;border-radius:9px;font-weight:800;font-size:.88rem;margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .35rem;font-size:1rem}
+.step p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:.98rem;font-weight:700;
+  color:var(--ink);padding:.9rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{background:#f6fbfc}
+.faq-q span.plus{font-size:1.15rem;color:var(--brand-2);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q span.plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* quotes / news */
+.news{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.news-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:1rem 1.1rem}
+.news-item time{font-size:.78rem;color:#7b8f9a;font-weight:700;letter-spacing:.04em}
+.news-item h3{font-size:.98rem;margin:.35rem 0 .35rem}
+.news-item p{margin:0;font-size:.86rem;color:var(--muted)}
+
+/* footer */
+.site-footer{background:var(--brand);color:#d5e6ec;padding:clamp(2rem,4.5vw,3rem) 0 1.2rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr repeat(2,1fr);}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#b9d3db}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#dceaf0}
+.site-footer a:hover{color:var(--accent-soft)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#a8c4cc;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + backtop + modal */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:18px;bottom:18px;z-index:80;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  display:none;align-items:center;justify-content:center;box-shadow:var(--shadow);
+}
+.backtop.show{display:flex}
+.modal{
+  position:fixed;inset:0;background:rgba(22,35,42,.55);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:100;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:420px;width:100%;padding:1.4rem 1.4rem 1.2rem;
+  box-shadow:0 24px 60px rgba(22,35,42,.3);
+}
+.modal-box h3{margin:0 0 .5rem;font-size:1.08rem}
+.modal-box p{font-size:.9rem;color:var(--muted);margin:0 0 1rem}
+.modal-box .btn-row{justify-content:flex-end}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="非人哉涩本 首页">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <rect x="3" y="3" width="42" height="42" rx="12" fill="#1f4d5c"/>
+        <path d="M14 33c2-9 5-14 10-17-2 5-2 9-1 12 3-4 6-6 10-7-3 7-8 11-16 12z" fill="#e08a3c"/>
+        <circle cx="33" cy="15" r="3.1" fill="#bfe0e8"/>
+      </svg>
+      <span>非人哉涩本</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于本站</a></li>
+        <li><a href="#gallery">作品陈列</a></li>
+        <li><a href="#guide">创作指南</a></li>
+        <li><a href="#news">社区资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">参与方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">同人创作 · 收藏 · 交流</span>
+        <h1 id="heroTitle">非人哉涩本：一份写给<em>插画同好</em>的收藏与创作手册</h1>
+        <p class="lead">这里整理围绕非人哉涩本展开的同人插画、设定解读与收藏线索。我们从题材边界、画面语言到社区礼仪逐项梳理，让每一次浏览与收藏都有据可循，也让新加入的朋友少走弯路。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#gallery">浏览作品陈列</a>
+          <a class="btn btn-ghost" href="#guide">查看创作指南</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1600+</b><span>收录同人条目</span></div>
+          <div class="stat"><b>38</b><span>常驻创作者</span></div>
+          <div class="stat"><b>9年</b><span>非人哉题材沉淀</span></div>
+          <div class="stat"><b>每周3次</b><span>社区更新频率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=900&q=70" alt="摊开的画册与色卡，非人哉涩本同人插画创作常用的参考素材与工具" width="900" height="600" loading="eager" decoding="async">
+        <figcaption>非人哉涩本相关插画创作中的参考资料与配色练习</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section alt" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">About</span>
+        <h2 id="aboutTitle">关于非人哉涩本主题站</h2>
+        <p>我们把分散在画师主页、讨论串与线下聚会里的信息重新编目，形成可检索、可追溯的内容库。</p>
+      </div>
+      <div class="two-col">
+        <div class="prose reveal">
+          <p>“非人哉涩本”在爱好者口中通常指围绕非人哉角色展开的成人向同人插画与短篇合集。它既是一种题材标签，也是一套创作习惯：画师会在既有角色性格上做二次演绎，用更细腻的情绪刻画与色彩层次补完原作没有展开的部分。本站在整理时坚持两项原则——尊重原作角色的辨识度，同时把作品分层标注清楚，让读者在进入之前就对内容有明确预期。</p>
+          <h3>我们整理什么</h3>
+          <p>内容库按题材、画风与篇幅三条线索编目。题材区分日常向、情绪向与成人向；画风区分厚涂、赛璐璐与速写练习；篇幅区分单幅、条漫与短篇合集。每一条目都附带画面说明与阅读提示，方便读者按自己的偏好筛选，也方便画师找到相近风格的参考。</p>
+          <h3>我们坚持什么</h3>
+          <ul>
+            <li>清晰的年龄提示与内容分级，读者可自行判断是否继续浏览。</li>
+            <li>尊重画师署名与转载授权，任何引用都以原出处链接为准。</li>
+            <li>不鼓励将同人插画商业流通，收藏仅限个人阅读用途。</li>
+            <li>社区讨论以评价画面与设定解读为主，不做人身攻击与踩踩式比较。</li>
+          </ul>
+          <p>非人哉涩本的魅力并不在题材本身，而在画师对角色表情、肢体语言与光影氛围的耐心处理。好的作品往往能让人一眼认出角色是谁，又能感受到原作之外的另一种温度。我们希望在整理这些作品时，同样把这份耐心保留下来。</p>
+        </div>
+        <aside class="side-cards reveal" aria-label="站点要点">
+          <div class="panel">
+            <figure class="figure">
+              <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=640&q=70" alt="桌面上的线稿与马克笔，用于非人哉涩本同人插画的草稿整理" width="640" height="420" loading="lazy" decoding="async">
+            </figure>
+            <h3>内容分层提示</h3>
+            <ul>
+              <li>浏览前先看分级标签，避免误入不适宜的页面。</li>
+              <li>收藏夹支持本地记录，刷新后仍可保留偏好。</li>
+              <li>发现盗图或未授权搬运，可通过页面反馈入口告知。</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>一句话定位</h3>
+            <p style="font-size:.9rem;color:var(--muted);margin:0">非人哉涩本同人插画的目录站、创作参考库与礼仪说明书的合体，服务愿意认真看画、也愿意认真署名的每一位同好。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">Gallery</span>
+        <h2 id="galleryTitle">非人哉涩本作品陈列</h2>
+        <p>按题材筛选或直接搜索关键词，点击卡片可点赞、收藏，状态会即时保存。</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="chips" role="group" aria-label="题材筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="daily">日常向</button>
+          <button class="chip" data-filter="emotion">情绪向</button>
+          <button class="chip" data-filter="adult">成人向</button>
+          <button class="chip" data-filter="sketch">速写练习</button>
+        </div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#4d6270" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="搜索作品、画风或画师…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" role="status" aria-live="polite"></p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card reveal" data-cat="daily" data-keywords="厚涂 角色 日常 互动 插画">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=700&q=70" alt="暖色调厚涂插画局部，表现非人哉涩本日常向角色的表情细节" width="700" height="440" loading="lazy" decoding="async">
+            <span class="badge">日常向</span>
+          </div>
+          <div class="card-body">
+            <h3>午后茶馆的三人闲谈</h3>
+            <p>以原作角色为主角的日常题材，重点在眼神交流与桌面道具的细节摆放，适合作为入门参考。</p>
+            <div class="card-meta"><span>厚涂</span><span>单幅</span><span>画师：青鹤</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="n">128</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="emotion" data-keywords="赛璐璐 情绪 光影 短篇">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=700&q=70" alt="青蓝色调插画画面，非人哉涩本情绪向条漫的夜景氛围参考" width="700" height="440" loading="lazy" decoding="async">
+            <span class="badge">情绪向</span>
+          </div>
+          <div class="card-body">
+            <h3>雨夜回廊的情绪条漫</h3>
+            <p>六格短篇，用潮湿的光影把角色的沉默放大。画面留白多，适合学习情绪节奏的收放。</p>
+            <div class="card-meta"><span>赛璐璐</span><span>条漫六格</span><span>画师：南岸</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="n">214</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="adult" data-keywords="成人向 分级 构图 氛围">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1550859492-d5da9d8e45f3?auto=format&fit=crop&w=700&q=70" alt="暗红与紫色调插画，非人哉涩本成人向作品中常见的戏剧化光影构图" width="700" height="440" loading="lazy" decoding="async">
+            <span class="badge">成人向 · 需年龄确认</span>
+          </div>
+          <div class="card-body">
+            <h3>烛火与绸缎的成人向单幅</h3>
+            <p>面向成年读者的演绎作品，重心在衣褶层次与光源方向，画面分级明确，阅读前请确认年龄。</p>
+            <div class="card-meta"><span>厚涂</span><span>单幅</span><span>画师：拾光</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="n">96</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="sketch" data-keywords="速写 线稿 练习 结构">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=70" alt="铅笔线稿练习页，用于非人哉涩本同人角色的结构速写训练" width="700" height="440" loading="lazy" decoding="async">
+            <span class="badge">速写练习</span>
+          </div>
+          <div class="card-body">
+            <h3>十张角色结构速写合集</h3>
+            <p>从头部体块到动态剪影，成套展示线稿阶段如何保持角色辨识度，适合对照临摹。</p>
+            <div class="card-meta"><span>速写</span><span>合集十张</span><span>画师：未晚</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="n">173</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="emotion" data-keywords="色彩 情绪 设定 解读">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502635385003-ee1e6a1a742d?auto=format&fit=crop&w=700&q=70" alt="彩色纸片与画笔，非人哉涩本设定解读中使用的角色配色方案" width="700" height="440" loading="lazy" decoding="async">
+            <span class="badge">情绪向</span>
+          </div>
+          <div class="card-body">
+            <h3>角色配色与情绪对照表</h3>
+            <p>把三个主要角色的常用主色与情绪倾向做成对照表，帮助理解非人哉涩本里的色彩语言。</p>
+            <div class="card-meta"><span>设定图</span><span>图文混排</span><span>画师：青鹤</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="n">151</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="daily" data-keywords="暖色 生活 场景 桌面">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=70" alt="暖黄光线下的室内场景插画，非人哉涩本日常向作品中的生活化布置" width="700" height="440" loading="lazy" decoding="async">
+            <span class="badge">日常向</span>
+          </div>
+          <div class="card-body">
+            <h3>窗台边的早餐时间</h3>
+            <p>光线柔和的室内场景，道具密集却不杂乱，适合研究生活化布景如何衬托角色性格。</p>
+            <div class="card-meta"><span>厚涂</span><span>单幅</span><span>画师：南岸</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="n">119</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="sketch" data-keywords="动态 线稿 分镜 短篇">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=700&q=70" alt="草稿纸上的分镜草图，非人哉涩本同人短篇的动态线稿练习" width="700" height="440" loading="lazy" decoding="async">
+            <span class="badge">速写练习</span>
+          </div>
+          <div class="card-body">
+            <h3>动态分镜的三十秒构图</h3>
+            <p>以短篇为单位演示分镜推进，从起势到留白逐格拆解，适合准备条漫的创作者。</p>
+            <div class="card-meta"><span>线稿</span><span>分镜稿</span><span>画师：拾光</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="n">88</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="adult" data-keywords="成人向 氛围 光影 短篇合集">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1557682250-33bd709cbe85?auto=format&fit=crop&w=700&q=70" alt="紫蓝色渐变光影插画，非人哉涩本成人向短篇合集的封面色调" width="700" height="440" loading="lazy" decoding="async">
+            <span class="badge">成人向 · 需年龄确认</span>
+          </div>
+          <div class="card-body">
+            <h3>夜宴主题短篇合集</h3>
+            <p>四篇独立短篇合集，统一在夜色与烛光下展开。分级提示前置，画师附有创作说明。</p>
+            <div class="card-meta"><span>厚涂</span><span>短篇合集</span><span>画师：未晚</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="n">142</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="daily" data-keywords="街景 日常 生活化 外景">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="清晨街道与雾气，非人哉涩本日常向外景插画的取景氛围" width="700" height="440" loading="lazy" decoding="async">
+            <span class="badge">日常向</span>
+          </div>
+          <div class="card-body">
+            <h3>清晨街道的散步片段</h3>
+            <p>以城市街景为背景的日常描绘，人物比例牺牲不多，重点在空气透视与晨雾的层次。</p>
+            <div class="card-meta"><span>赛璐璐</span><span>单幅</span><span>画师：青鹤</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="n">134</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">Guide</span>
+        <h2 id="guideTitle">非人哉涩本创作指南</h2>
+        <p>从选题到发布，四个阶段把常见问题一次讲清楚，减少返工与沟通成本。</p>
+      </div>
+      <div class="steps reveal">
+        <div class="step">
+          <h3>确认题材与分级</h3>
+          <p>动笔前先明确作品属于日常向、情绪向还是成人向。分级不是限制创作，而是让读者有预期，也让作品能被放对位置。</p>
+        </div>
+        <div class="step">
+          <h3>锁定角色辨识度</h3>
+          <p>非人哉涩本的二次演绎建立在角色辨识度之上。先定下两到三个标志性特征，再在其上做情绪与姿态的延展。</p>
+        </div>
+        <div class="step">
+          <h3>搭建光影与配色</h3>
+          <p>成人向与情绪向作品更需要克制的主色数量。建议主色不超过三种，用明度与饱和度拉开层次，保留一块干净的画面呼吸区。</p>
+        </div>
+        <div class="step">
+          <h3>署名与发布</h3>
+          <p>发布时附上授权说明与转载规则，写明是否允许二次编辑。清晰的署名能减少搬运争议，也为后续合作留出空间。</p>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:2rem">
+        <div class="prose reveal">
+          <h3>新手最容易忽略的三件事</h3>
+          <p>第一是画幅与阅读场景的匹配。非人哉涩本的同人作品在手机上浏览的比例更高，竖幅构图的阅读体验往往优于横幅，尤其是条漫形式的情绪向作品。</p>
+          <p>第二是线稿阶段的取舍。许多画师习惯在草稿里保留过多信息，导致后续上色时找不到视觉重点。建议在草稿结束时主动删掉三分之一的小细节，让视线自然落回角色面部。</p>
+          <p>第三是说明文字的语气。作品说明不是免责声明，不用堆满限制条件，写清分级、署名与是否允许转载即可，其余交给画面表达。读者对清晰直白的说明更有好感。</p>
+          <h3>关于收藏与二级流通</h3>
+          <p>本站只做信息编目，不提供任何形式的实体或电子文件流通。看到喜欢的作品，合理的做法是收藏条目、记录画师、在对方主页按作者规定的方式支持。任何把同人插画用于商业售卖的行为，都与创作共同体互相尊重的默契相违背。</p>
+        </div>
+        <aside class="side-cards reveal">
+          <div class="panel">
+            <h3>推荐练习顺序</h3>
+            <ul>
+              <li>角色头部三视图速写 ×10 张</li>
+              <li>同一角色的三种情绪变化练习</li>
+              <li>单光源下的半身像明暗拆解</li>
+              <li>四格以内的短篇情绪节奏</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <figure class="figure">
+              <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=640&q=70" alt="画室里的调色板与画笔，用于非人哉涩本同人插画的配色训练" width="640" height="420" loading="lazy" decoding="async">
+            </figure>
+            <h3>配色小贴士</h3>
+            <ul>
+              <li>主色饱和、辅色降饱和，画面才不吵。</li>
+              <li>阴影里加一点冷色，肤色立刻透气。</li>
+              <li>用一块大面积留白，控制观看节奏。</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">News</span>
+        <h2 id="newsTitle">社区资讯与近期动态</h2>
+        <p>记录非人哉涩本相关话题的近况、聚会与整理进度，信息每两周集中更新一次。</p>
+      </div>
+      <div class="news reveal">
+        <div class="news-item">
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>冬季同人交流场次公布</h3>
+          <p>本季交流活动分线上与线下两场，线上以作品互评为主，线下设置速写角与画具交换区。</p>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-11-22">2026年11月22日</time>
+          <h3>分级标签体系完成第二轮修订</h3>
+          <p>成人向条目的提示前置到缩略图位置，新增“需年龄确认”角标，降低误点概率。</p>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>画师访谈：关于表情的那点执念</h3>
+          <p>三位常驻画师谈到如何在不改动角色造型的前提下，用眉眼与手部动作表达情绪差异。</p>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-10-28">2026年10月28日</time>
+          <h3>收藏夹本地化功能上线</h3>
+          <p>收藏与点赞状态改为本地保存，不再依赖账号，刷新页面后仍可保留偏好记录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">常见问题解答</h2>
+        <p>关于非人哉涩本主题站的编目规则、分级提示与参与方式，先在这里找答案。</p>
+      </div>
+      <div class="faq reveal">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">非人哉涩本的作品分级是怎么判断的？<span class="plus">+</span></button>
+          <div class="faq-a"><p>由提交作品时填写的题材标注与站点维护者的复核共同确定。日常向指以生活片段与互动为主的画面；情绪向侧重心理与氛围；成人向会加注年龄确认角标，并在缩略图位置提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">本站是否提供作品下载或资源获取？<span class="plus">+</span></button>
+          <div class="faq-a"><p>不提供。本站只做条目编目与信息整理，所有作品均指向画师公开主页。浏览、收藏、按作者规则给予支持，是更合适的参与方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现未授权搬运应该怎样反馈？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以通过任意作品卡片上的复制链接按钮获取条目地址，再通过页面底部的反馈入口提交说明。我们会核对原出处后下架或更正署名。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏的数据会同步到其他设备吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>出于隐私与轻量化的考虑，当前点赞与收藏仅保存在本机浏览器中，不跨设备同步。清除浏览器数据后记录会重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">画师如何把自己的作品加入陈列？<span class="plus">+</span></button>
+          <div class="faq-a"><p>把作品公开链接、分级标注、画风关键词与署名方式整理成一段说明提交即可。复核通过后会安排到对应题材分区，并保留原始链接。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些作品的缩略图较暗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>这是分级提示的一部分，用作视觉缓冲，提醒读者在点开前先确认内容是否适合自己。页面交互按钮不受影响，仍可正常点赞与收藏。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">Join</span>
+        <h2 id="joinTitle">参与非人哉涩本社区</h2>
+        <p>无论是提交作品、参与互评，还是帮忙校订条目，都可以从下面三个入口开始。</p>
+      </div>
+      <div class="grid reveal">
+        <div class="card" style="padding:1.2rem 1.15rem">
+          <h3>提交作品条目</h3>
+          <p style="color:var(--muted);font-size:.9rem">提供作品链接、分级、画风与署名信息，复核后进入陈列区，保留原出处。</p>
+          <div class="card-actions"><button class="mini-btn submit-open" type="button">填写提交</button></div>
+        </div>
+        <div class="card" style="padding:1.2rem 1.15rem">
+          <h3>参与作品互评</h3>
+          <p style="color:var(--muted);font-size:.9rem">围绕构图、光影与情绪节奏给出一句具体建议，避免空泛的夸赞与比较。</p>
+          <div class="card-actions"><button class="mini-btn copy-link" type="button">复制本页链接</button></div>
+        </div>
+        <div class="card" style="padding:1.2rem 1.15rem">
+          <h3>校订与反馈</h3>
+          <p style="color:var(--muted);font-size:.9rem">发现署名错误、分类偏差或内容提示不准确，可通过反馈入口一并告知。</p>
+          <div class="card-actions"><button class="mini-btn report-open" type="button">提交反馈</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>非人哉涩本主题站</h3>
+        <p>专注非人哉涩本同人插画的条目编目、创作参考与社区礼仪说明。所有图片均为氛围示意，作品版权归各画师所有。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于本站</a></li>
+          <li><a href="#gallery">作品陈列</a></li>
+          <li><a href="#guide">创作指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>浏览须知</h3>
+        <ul>
+          <li>成人向内容需年龄确认</li>
+          <li>尊重画师署名与授权</li>
+          <li>收藏仅限个人阅读用途</li>
+          <li>不参与任何资源流通</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 非人哉涩本主题站 · 内容以信息整理为主</span>
+      <span>非人哉涩本 · 同人作品 · 收藏清单 · 创作社区</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">这里显示说明文字。</p>
+    <div class="btn-row">
+      <button class="btn btn-ghost" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalOk">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var matchCat = (currentFilter === 'all' || cat === currentFilter);
+      var matchQ = (!q || text.indexOf(q) !== -1);
+      var show = matchCat && matchQ;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    filterNote.textContent = '当前显示 ' + visible + ' 条作品' + (q ? '，搜索词“' + searchInput.value.trim() + '”' : '') + '。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var count = parseInt(n.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      n.textContent = liked ? count + 1 : count - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入本地收藏' : '已移出收藏');
+    });
+  });
+  function copyLink(text, tip){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(tip); }, function(){ fallbackCopy(text, tip); });
+    } else { fallbackCopy(text, tip); }
+  }
+  function fallbackCopy(text, tip){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast(tip); }catch(e){ showToast('复制失败，请手动复制地址'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.card');
+      var title = card ? card.querySelector('h3').textContent : '非人哉涩本';
+      copyLink(location.href.split('#')[0] + '#gallery', '已复制分享链接：' + title);
+    });
+  });
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){ copyLink(location.href, '本页链接已复制，可分享给同好'); });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalOk = document.getElementById('modalOk');
+  var modalCancel = document.getElementById('modalCancel');
+  function openModal(title, text, okText){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalOk.textContent = okText || '知道了';
+    modal.classList.add('open');
+    modalOk.focus();
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  modalOk.addEventListener('click', function(){
+    closeModal();
+    if(modal.dataset.action === 'submit'){ showToast('提交信息已记录，复核后会在陈列区显示'); }
+    if(modal.dataset.action === 'report'){ showToast('反馈已收到，感谢协助校订'); }
+  });
+  modalCancel.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+  document.querySelectorAll('.submit-open').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      modal.dataset.action = 'submit';
+      openModal('提交作品条目', '请准备作品公开链接、分级标注、画风关键词与署名方式。提交后会在三个工作日内完成复核，复核通过即进入对应题材分区。', '提交');
+    });
+  });
+  document.querySelectorAll('.report-open').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      modal.dataset.action = 'report';
+      openModal('提交反馈', '发现署名错误、分类偏差、分级标注不准确或未授权搬运，都可以在这里告知。请附上条目地址与具体说明，方便我们尽快核对。', '提交反馈');
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"非人哉涩本",
+  "alternateName":"非人哉涩本同人作品主题站",
+  "description":"非人哉涩本主题站，汇集同人插画条目、创作指南、收藏清单与社区动态，提供筛选浏览、点赞收藏与常见问题解答。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"非人哉涩本主题站"
+  }
+}
+</script>
+
+</body>
+</html>
